@@ -1,4 +1,4 @@
-# Django Backend Portfolio
+# Django Backend Projects
 
 A runnable collection adapted from Neda Esfandiari's project-oriented Backend Development with Django coursework at Quera College (certificate issued January 2025, Perfect level).
 
